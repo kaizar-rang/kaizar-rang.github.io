@@ -1832,11 +1832,11 @@
     },
     {
       "date": "2026-12-08",
-      "count": 0,
-      "level": 0
+      "count": 15,
+      "level": 3
     }
   ],
   "total": {
-    "lastYear": 1549
+    "lastYear": 1564
   }
 }
