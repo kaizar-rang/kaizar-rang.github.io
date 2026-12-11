@@ -1842,11 +1842,16 @@
     },
     {
       "date": "2026-12-10",
+      "count": 19,
+      "level": 3
+    },
+    {
+      "date": "2026-12-11",
       "count": 0,
       "level": 0
     }
   ],
   "total": {
-    "lastYear": 1566
+    "lastYear": 1585
   }
 }
