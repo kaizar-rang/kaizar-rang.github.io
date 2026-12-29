@@ -1829,9 +1829,14 @@
       "date": "2026-12-28",
       "count": 11,
       "level": 2
+    },
+    {
+      "date": "2026-12-29",
+      "count": 18,
+      "level": 3
     }
   ],
   "total": {
-    "lastYear": 1732
+    "lastYear": 1750
   }
 }
