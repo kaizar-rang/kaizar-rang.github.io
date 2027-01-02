@@ -1849,9 +1849,14 @@
       "date": "2027-01-01",
       "count": 9,
       "level": 2
+    },
+    {
+      "date": "2027-01-02",
+      "count": 3,
+      "level": 1
     }
   ],
   "total": {
-    "lastYear": 1773
+    "lastYear": 1776
   }
 }
